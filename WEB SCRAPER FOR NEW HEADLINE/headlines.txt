@@ -1,0 +1,30 @@
+1. Please don't spam people looking for employment. It's just cruel
+2. Why Janet? (2023)
+3. Fidonet: Technology, Use, Tools, and History (1993)
+4. Adafruit Receives Demand Letter from Fenwick Legal Counsel on Behalf of Flux.ai
+5. Expanding Project Glasswing
+6. Apple rejected my dictation app for using the accessibility API
+7. A walking tour of surveillance infrastructure in Seattle
+8. CSS-Native Parallax Effect
+9. You Don't Love Systemd Timers Enough
+10. The newest Instagram “exploit” is the goofiest I've seen
+11. Great Question (YC W21) Is Hiring Applied AI Interns
+12. Can the stockmarket swallow Anthropic, SpaceX and OpenAI?
+13. Muxcard, a dyi credit card size computer
+14. macOS needs its grid back
+15. Webcam head tracking, webcam to control in‑game FOV
+16. Show HN: Eyeball
+17. Martin Scorsese Is Embracing A.I
+18. CQL: Categorical Databases
+19. Stop Ruining It
+20. OpenAI frontier models and Codex are now available on AWS
+21. Chipotlai Max
+22. Why Custom Attributes in .NET Give Me Nightmares
+23. Strace-ui, Bonsai_term, and the TUI renaissance
+24. Debug Project
+25. CS336: Language Modeling from Scratch
+26. AI Agent Guidelines for CS336 at Stanford
+27. Should you normalize RGB values by 255 or 256?
+28. How is Groq raising more money?
+29. Microsoft builds MacBook Pro rival with NVIDIA-powered Surface Laptop Ultra
+30. Fooling around with encrypted reasoning blobs
